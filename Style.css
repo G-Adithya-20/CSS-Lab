@@ -1,0 +1,119 @@
+ body 
+        {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header 
+        {
+            display: flex;
+            justify-content: space-between;
+            /*distributes the available free space evenly*/
+            align-items: center;
+            background-color: rgb(239, 235, 235);
+            padding-top: 10px;
+            padding-bottom: 30px;
+            padding-right: 110px;
+        }
+
+        footer 
+        {
+            padding-top: 15px;
+            background-color: rgb(239, 235, 235);
+            padding-left: 250px;
+            text-align: justify;
+            font-size: 12px;
+            color: gray;
+        }
+
+        img 
+        {
+            margin-left: 250px;
+            margin-right: 350px;
+        }
+
+        ul li 
+        {
+            display: inline;
+            list-style-type: none;
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 17px;
+        }
+
+        ul li a 
+        {
+            color: rgb(79, 67, 158)
+        }
+
+        main 
+        {
+            padding-bottom: 10px;
+            padding-right: 230px;
+            padding-left: 250px;
+        }
+
+        p 
+        {
+            color: rgb(117, 116, 116);
+            text-align: justify;
+            font-size: 18px;
+        }
+
+        h1 
+        {
+            margin-top: 100px;
+            letter-spacing: 1px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            letter-spacing: 1px;
+            margin-top: 40px;
+        }
+
+        a 
+        {
+            text-decoration: none;
+        }
+
+        #iana
+        {
+            list-style-type: square;
+        }
+
+        #iana li a 
+        {
+            color: rgb(73, 152, 243);
+            text-decoration: none;
+            font-size: 19.5px;
+            margin-left: 0px;
+        }
+
+        h6 
+        {
+            margin-left: 250px;
+            color: gray;
+            font-size: 13px;
+            margin-top: 20px;
+            padding: 8px;
+        }
+
+        #para,#para2
+        {
+            color:gray;
+            font-size: 13px;
+            word-spacing: 2px;
+        }
+
+        #para2
+        {
+            font-weight: bold;
+        }
+       
+        table
+        {
+            cursor: pointer;
+        }
