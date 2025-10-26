@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERC Login/Register</title>
+    <style>
+        body
+        {
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            
+        }
+        #row
+        {
+            display: flex;
+            height: 100vh;
+        } 
+        #col-1 
+        {
+            background-color: rgb(47, 47, 49);
+            width:60%;
+            padding-right: 20px;
+        }
+        #col-1 img
+        {
+            width:180px;
+            margin-left:40px;
+            margin-top:60px;
+            padding-left: 20px;
+        }
+        #col-1 h1
+        {
+            margin-top: 80px;
+            margin-left: 40px;
+            padding-left: 19px;
+            font-size: 45px;
+            margin-bottom: 2px;
+        }
+        #col-1 h3
+        {
+            margin-left: 40px;
+            color: rgb(97, 95, 95);
+            padding-left: 20px;
+            padding-bottom: 20px;
+        }
+        #col-1 p
+        {
+            margin-left: 40px;
+            font-size: 13px;
+            line-height: 28px;
+            letter-spacing: 1.5px;
+            word-spacing: 0.8px;
+            color: rgb(97, 95, 95); 
+            padding-right: 60px;
+            padding-left: 20px;
+            text-align: justify;
+        }
+        button
+        {
+            background-color: #00b359;
+            margin-left: 60px;
+            padding:12px 25px;
+            color:white;
+            cursor: pointer;
+            border: none;
+            margin-top: 15px;
+            
+        }
+        .footer 
+        {
+            margin-top: 100px;
+            margin-left: 60px;
+            color: rgb(97, 95, 95);
+            display: flex;
+        }
+        .footer select
+        {
+             background:rgb(47, 47, 49);
+             color:  rgb(97, 95, 95);
+             border: 1px none rgb(97, 95, 95);
+             font-size: 14px;
+             text-transform: uppercase;
+        }
+        .footer p
+        {
+            margin: 0;
+            display: flex;
+            gap: 20px;
+            text-align: center;
+        }
+        .footer span
+        {
+            font-size: 13px;
+        }
+        #col-2
+        {
+            background-color: #00b359;
+            width:40%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .login 
+        {
+            width: 70%;
+            text-align: center;
+        }
+        .login h4
+        {
+            font-size: 22px;
+            letter-spacing: 1px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-left: 0;
+        } 
+        .login input 
+        {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-style: none none solid none;
+            color: white;
+            font-size: 14px;
+            background-color: #00b359;
+        }
+        .login input::placeholder
+         {
+            color: rgba(255, 255, 255, 0.703);
+         }
+
+          .login button 
+        {
+            background-color: white;
+            color: #00b359;
+            border: none;
+            padding: 10px 30px;
+            cursor: pointer;
+            margin-top: 10px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+          .login a 
+        {
+            margin-top: 10px;
+            color: white;
+            text-decoration: none;
+            padding-left: 20px;
+        }
+        .login a:hover 
+        {
+             text-decoration: underline;
+       }
+    </style>
+</head>
+
+<body>
+<div id="row">
+    <!-- Left -->
+    <div id="col-1">
+
+        <img src="https://cosy.erc.edu/assets/my-erc/img/logo-white.png" alt="ERC">
+        <h1>Welcome</h1>
+        <h3>Register for an ERC account here.</h3>
+
+        <p>
+        Register for a free ERC account here and get access to the webshop,academy and MyERC membership portal.
+        Tempor incididunt ut labore et dolore magna aliqua.Utenims ad minom veriam,quis nostrud exercitation 
+        ullamco laboris nisi ut aliquip ex ea commodo consequat.Duis aute irure dolor in reprehenderit in 
+        voluptate velit esse cillium dolore eu fugiat pariatur.Excepteur sint occaecat cupidatant non proident,sunt in culpa qui.
+        </p>
+
+        <button type="button">Register Here</button>
+
+        <div class="footer">
+            <form method="get">
+                <select name="lan" id="lan">
+                <option value="Choose Language">Choose Language</option>
+                <option value="English">English</option>
+                <option value="French">French</option>
+                <option value="Mandrain">Mandrain</option>
+                </select>
+            </form>
+            <p>
+            <span>HELP CENTER</span>
+            <span>ERC WEBSITE</span>
+           <span> ERC WEBSHOP</span> </p> 
+        </div>
+    </div>
+
+    <!-- Right -->
+    <div id="col-2">
+        <div class="login">
+            <h4>Or login to your account</h4>
+            <input type="email" placeholder="Your Email">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+            <a href="#">Forget Password?</a>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>
