@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iana</title>
+    <style>
+        body 
+        {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header 
+        {
+            display: flex;
+            justify-content: space-between;
+            /*distributes the available free space evenly*/
+            align-items: center;
+            background-color: rgb(239, 235, 235);
+            padding-top: 10px;
+            padding-bottom: 30px;
+            padding-right: 110px;
+        }
+
+        footer 
+        {
+            padding-top: 15px;
+            background-color: rgb(239, 235, 235);
+            padding-left: 250px;
+            text-align: justify;
+            font-size: 12px;
+            color: gray;
+        }
+
+        img 
+        {
+            margin-left: 250px;
+            margin-right: 350px;
+        }
+
+        ul li 
+        {
+            display: inline;
+            list-style-type: none;
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 17px;
+        }
+
+        ul li a 
+        {
+            color: rgb(79, 67, 158)
+        }
+
+        main 
+        {
+            padding-bottom: 10px;
+            padding-right: 230px;
+            padding-left: 250px;
+        }
+
+        p 
+        {
+            color: rgb(117, 116, 116);
+            text-align: justify;
+            font-size: 18px;
+        }
+
+        h1 
+        {
+            margin-top: 100px;
+            letter-spacing: 1px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            letter-spacing: 1px;
+            margin-top: 40px;
+        }
+
+        a 
+        {
+            text-decoration: none;
+        }
+
+        #iana
+        {
+            list-style-type: square;
+        }
+
+        #iana li a 
+        {
+            color: rgb(73, 152, 243);
+            text-decoration: none;
+            font-size: 19.5px;
+            margin-left: 0px;
+        }
+
+        h6 
+        {
+            margin-left: 250px;
+            color: gray;
+            font-size: 13px;
+            margin-top: 20px;
+            padding: 8px;
+        }
+
+        #para,#para2
+        {
+            color:gray;
+            font-size: 13px;
+            word-spacing: 2px;
+        }
+
+        #para2
+        {
+            font-weight: bold;
+        }
+       
+        table
+        {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="Logo.svg.svg" alt="Homepage">
+        <ul>
+            <li><a href="https://www.iana.org/domains">Domains</a></li>
+            <li><a href="https://www.iana.org/protocols">Protocols</a></li>
+            <li><a href="https://www.iana.org/numbers">Numbers</a></li>
+            <li><a href="https://www.iana.org/about">About</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <h1>Example Domains</h1>
+        <p>As described in <a href="https://www.rfc-editor.org/rfc/rfc2606.html">RFC 2606</a> and <a href="https://www.rfc-editor.org/rfc/rfc6761.html">RFC 6761</a>, a number of domains such as example.com
+            and example.org are maintained
+            for documentation purposes. These domains may be used as illustrative examples in documents without prior
+            coordination with us. They are not available for registration or transfer.</p>
+
+        <p>We provide a web service on the example domain hosts to provide basic information on the purpose of the
+            domain.
+            These web services are provided as best effort, but are not designed to support production applications.
+            While
+            incidental traffic for incorrectly configured applications is expected, please do not design applications
+            that
+            require the example domains to have operating HTTP service.</p>
+
+        <h2>Further Reading</h2>
+        <ul id="iana">
+            <li><a href="https://www.iana.org/domains/reserved">IANA-managed Reserved Domains</a></li>
+        </ul>
+    </main>
+
+    <h6>Last revised 2017-05-13.</h6>
+    <footer>
+        <table>
+            <tr>
+                <th>Domain names</th>
+                <td>Root Zone Registry</td>
+                <td>.INT Registry</td>
+                <td>.ARPA Registry</td>
+                <td>IDN Repository</td>
+            </tr>
+           
+            <tr>
+                <th>Number Resources</th>
+                <td>Abuse Information</td>
+            </tr>
+            
+            <tr>
+                <th>Protocols</th>
+                <td>Protocol Registries</td>
+                <td>Time Zone Database</td>
+            </tr>
+    
+            <tr>
+                <th>About Us</th>
+                <td>News</td>
+                <td>Performance</td>
+                <td>Excellence</td>
+                <td>Archive</td>
+                <td>Contact Us</td>
+            </tr>
+        </table>
+        <p id="para">The IANA functions coordinate the Internet’s globally unique identifiers, and are provided by <b> Public Technical
+        Identifiers</b>, an affiliate of <b> ICANN.</b></p>
+
+        <p id="para2">Privacy Policy Terms of Service</p>
+    </footer>
+</body>
+
+</html>

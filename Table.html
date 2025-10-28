@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body
+        {
+            margin-top: 30px;
+        }
+        table
+        {
+            width:60%;
+            border-collapse: collapse;
+            margin-top: 40px;
+        }
+        table,th,td
+        {
+            border:1px solid gainsboro;
+            margin-left: 10px;
+        }
+        th,td
+        {
+            text-align: left;
+        }
+        td
+        {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-right: 10px;
+            padding-left: 5px;
+        }
+        th
+        {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-right: 10px;
+            padding-left: 7px;
+        }
+       form,#z
+        {
+            display:inline;
+        }
+        form
+        {
+          margin-right: 190px;  
+          margin-left: 10px;
+        }
+        #z
+        {
+            margin-right: 270px;
+        }
+        .bi
+        {
+            font-size: 50px;
+        }
+        p
+        {
+            margin-left: 10px;
+        }
+        #fr
+        {
+            border: 1px solid black;
+        }
+        div
+        {
+        display : flex;
+        }
+        .pagination 
+        {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        }
+        .pagination button
+        {
+        border: 1px solid #ccc;
+        padding: 5px 10px;
+        border-radius: 80px; 
+        cursor: pointer;
+        min-width: 35px;
+        text-align: center;
+       }
+       .pagination button:first-child
+        {
+        border-radius: 0px; 
+        }
+       .pagination button:last-child
+        {
+        border-radius: 0px; 
+        }
+    </style>
+</head>
+
+<body>
+    <form method="get">
+        <label>show
+            <select name="opt" id="opt">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5" selected>5</option>
+            </select>
+            entries
+        </label>
+    </form>
+    <p id="z" style="font-size: 20px;">Customer <b> Details</b></p>
+    <form id="fr" method="get"> 
+        <label></label>
+        <input type="search" id="name" name="name" placeholder="search">
+    </form>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Address</th>
+                <th>City</th>
+                <th>Pincode</th>
+                <th>Country</th>
+                <th>Actions</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Thomas Hardy</td>
+                <td>89 Chiarsco Rd.</td>
+                <td>Portland</td>
+                <td>91219</td>
+                <td>USA</td>
+                <td><i class="fa-solid fa-eye" style="color: #5badec;"></i>
+                <i class="fa-solid fa-pencil" style="color: #FFD43B;"></i>
+                <i class="fa-solid fa-trash" style="color: #fd3a3a;"></i>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Maria Anders</td>
+                <td>Obere Str.57</td>
+                <td>Berlin</td>
+                <td>12209</td>
+                <td>Germany</td>
+                <td><i class="fa-solid fa-eye" style="color: #5badec;"></i>
+                <i class="fa-solid fa-pencil" style="color: #FFD43B;"></i>
+                <i class="fa-solid fa-trash" style="color: #fd3a3a;"></i>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Fran Wilson</td>
+                <td>C/Araquil,67</td>
+                <td>Madrid</td>
+                <td>28023</td>
+                <td>Spain</td>
+                <td><i class="fa-solid fa-eye" style="color: #5badec;"></i>
+                <i class="fa-solid fa-pencil" style="color: #FFD43B;"></i>
+                <i class="fa-solid fa-trash" style="color: #fd3a3a;"></i>
+                </td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Dominic Perrier</td>
+                <td>25,rue Lauriston</td>
+                <td>Paris</td>
+                <td>75016</td>
+                <td>France</td>
+                <td><i class="fa-solid fa-eye" style="color: #5badec;"></i>
+                <i class="fa-solid fa-pencil" style="color: #FFD43B;"></i>
+                <i class="fa-solid fa-trash" style="color: #fd3a3a;"></i>
+                </td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Martin Blank</td>
+                <td>Via Montebanco 34</td>
+                <td>Turin</td>
+                <td>10100</td>
+                <td>Italy</td>
+                <td><i class="fa-solid fa-eye" style="color: #5badec;"></i>
+                <i class="fa-solid fa-pencil" style="color: #FFD43B;"></i>
+                <i class="fa-solid fa-trash" style="color: #fd3a3a;"></i>
+                </td>
+            </tr>
+        </thead>
+    </table>
+  <div>
+        <p style="margin-right: 400px;">Showing 5 out of 25 entries</p>
+        <div class="pagination">
+            <button>Previous</button>
+            <button>1</button>
+            <button>2</button>
+            <button style="background-color: rgb(84, 164, 230);">3</button>
+            <button>4</button>
+            <button>5</button>
+            <button>Next</button>
+        </div>
+    </div>
+</body>
+</html>
